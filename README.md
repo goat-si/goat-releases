@@ -1,17 +1,10 @@
-# GOAT releases
+# GOAT 1 releases
 
-This repository hosts **binary releases** of GOAT, a multi-device control surface for coding agents. GOAT's source code is not published here.
+This repository keeps the **binary releases** of GOAT 1. Development moved to GOAT 2: get it from [trygoat.ai/download](https://trygoat.ai/download/) or [goat2-releases](https://github.com/goat-si/goat2-releases/releases), and bring your threads over with [this guide](https://github.com/goat-si/goat/blob/goat2/docs/user-guides/moving-from-goat1.md). GOAT 1's source is on the [`dev` branch](https://github.com/goat-si/goat/tree/dev) of goat-si/goat.
 
 ## Status
 
-No releases yet. The first nightly will appear under [Releases](https://github.com/goat-si/goat-releases/releases) as a prerelease named `v0.1.0-nightly.YYYYMMDD.N`.
-
-## Channels
-
-| Channel | What it is |
-|---|---|
-| nightly | Built automatically from the development branch after CI passes. Prerelease. May break. |
-| latest | Not available yet. |
+The last Stable release is [v0.1.20](https://github.com/goat-si/goat-releases/releases/tag/v0.1.20) (2026-12-04) and the last Nightly is [v0.1.21-nightly.20261207.445](https://github.com/goat-si/goat-releases/releases/tag/v0.1.21-nightly.20261207.445) (2026-12-07).
 
 ## Platforms and signing
 
